@@ -14,6 +14,8 @@
 | 2. 로그인   | 2.1 단국대학교 이메일 로그인 | [<img src="https://blog.kakaocdn.net/dn/dJZl73/btsGw2vzTEz/6VQKhzi5ZdAk978UjtVJPk/img.png" width="400"/>](image.png)   |가입시 입력한 이메일과 비밀번호를 통해 로그인 후 토큰을 로컬 저장소에 저장한다|
 |             | 2.2 로그인 정보 불일치 모달  |[<img src="https://blog.kakaocdn.net/dn/cYzomh/btsGwhNMWbv/pboWzAZNzD7St2px0NmocK/img.png" height="150"/>](image.png)   |로그인 실패 시 원인에 따른 토스트를 띄운다|
 
+<img src="https://blog.kakaocdn.net/dn/bsY9LD/btsGwxvRyBK/VKMR8qWTGjqxL5jJhHlsz0/img.png"/>
+
 <br/> 
 <br/>
 
